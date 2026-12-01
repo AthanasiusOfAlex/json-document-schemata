@@ -1,0 +1,103 @@
+{
+  "work_metadata": {
+    "id": "Scriptum",
+    "title_latin": "Scriptum super libros Sententiarum",
+    "title_english": "Commentary on the Sentences of Peter Lombard",
+    "siglum": "Scriptum",
+    "date_composition": "1252-1256",
+    "critical_edition": {
+      "name": "S. Thomae Aquinatis Scriptum super libros Sententiarum magistri Petri Lombardi episcopi Parisiensis, t. 1-2 ed. P. Mandonnet, t. 3-4 ed. M. F. Moos",
+      "publisher": "P. Lethielleux",
+      "year": "1933",
+      "notes": "Excerpt for the apparatus of v1.5, from a document built from the Latin text of aquinas.cc and collated with a scan of S. Thomae Aquinatis Scriptum super libros Sententiarum magistri Petri Lombardi episcopi Parisiensis, t. 1-2 ed. P. Mandonnet, t. 3-4 ed. M. F. Moos: the text is the edition's, in modern spelling, and each segment is a printed page. The last paragraph is aquinas.cc's bracketed clause, which the edition does not print (the editor's note 6 says that three parts are announced and two given); it stays in the text, and the apparatus marks it supplied, so that it is not cited from the edition's page."
+    }
+  },
+  "body": [
+    {
+      "node_id": "Scriptum-III",
+      "node_type": "liber",
+      "number": 3,
+      "title_latin": "Scriptum Super Sententiis III",
+      "children": [
+        {
+          "node_id": "Scriptum-III-D39",
+          "node_type": "distinctio",
+          "number": 39,
+          "children": [
+            {
+              "node_id": "Scriptum-III-D39-divisio",
+              "node_type": "divisio_textus",
+              "title_latin": "Divisio textus",
+              "paragraphs": [
+                {
+                  "paragraph_id": "Scriptum-III-D39-divisio-p36",
+                  "segments": [
+                    {
+                      "latin_text": "<i>Nunc superest videre</i> etc. Hic determinat de obligatione iuramenti. Et circa hoc tria facit.",
+                      "edition_location": {
+                        "volume": "3",
+                        "page": "1282"
+                      }
+                    }
+                  ],
+                  "source_ref": "Sent.III.D39.Div.37"
+                },
+                {
+                  "paragraph_id": "Scriptum-III-D39-divisio-p37",
+                  "run_on": true,
+                  "segments": [
+                    {
+                      "latin_text": "Primo ostendit in quo casu iuramentum obliget;",
+                      "edition_location": {
+                        "volume": "3",
+                        "page": "1282"
+                      }
+                    }
+                  ],
+                  "source_ref": "Sent.III.D39.Div.38"
+                },
+                {
+                  "paragraph_id": "Scriptum-III-D39-divisio-p38",
+                  "run_on": true,
+                  "segments": [
+                    {
+                      "latin_text": "secundo utrum incurratur periurium ex iuramento non obligatorio, ibi: <i>qui vero mutat etc.</i>",
+                      "edition_location": {
+                        "volume": "3",
+                        "page": "1282"
+                      }
+                    }
+                  ],
+                  "source_ref": "Sent.III.D39.Div.39"
+                },
+                {
+                  "paragraph_id": "Scriptum-III-D39-divisio-p39",
+                  "run_on": true,
+                  "segments": [
+                    {
+                      "latin_text": "[tertio de arte verborum quis iuret, ibi: <i>hoc etiam sciendum est</i>.]",
+                      "edition_location": {
+                        "volume": "3",
+                        "page": "1282"
+                      }
+                    }
+                  ],
+                  "apparatus": [
+                    {
+                      "at": 0,
+                      "words": 11,
+                      "lemma": "[tertio de arte verborum quis iuret, ibi: hoc etiam sciendum est.]",
+                      "kind": "supplied",
+                      "witness": "aquinas.cc"
+                    }
+                  ],
+                  "source_ref": "Sent.III.D39.Div.40"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

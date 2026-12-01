@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Integrity checks for Aquinas Opera Omnia JSON (aquinas-opera-omnia/v1.1 to v1.4).
+"""Integrity checks for Aquinas Opera Omnia JSON (aquinas-opera-omnia/v1.1 to v1.5).
 
 Schema validation (``validate.py``) proves each segment is *well-formed*. This
 script checks what the JSON Schema cannot, because it needs to compare one
@@ -10,8 +10,9 @@ segment with the next:
   * segments run forward through the edition (volume, page, line), and the column goes
     back on one page only where the page is divided across its width;
   * a paragraph marked ``run_on`` (v1.3) has a paragraph before it to run on from;
-  * an entry of a paragraph's ``apparatus`` (v1.4) finds its ``lemma`` at its place, and a
-    node's entry names in ``after`` an id of the document.
+  * an entry of a paragraph's ``apparatus`` (v1.4; v1.5 adds ``supplied`` and ``note``)
+    finds its ``lemma`` at its place, and a node's entry names in ``after`` an id of the
+    document.
 
 Findings are split into two levels:
 

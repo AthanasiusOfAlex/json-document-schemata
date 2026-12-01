@@ -11,7 +11,7 @@ The schema uses a unified, recursive tree structure with four layers:
 3. **`paragraph`**: A logical paragraph of text within a leaf-level node. Its Latin text is divided into segments.
 4. **`text_segment`**: The text printed at one citable location in the critical edition: a line where the edition numbers its lines, otherwise a page (and column).
 
-The current version is **v1.4** (`v1.4/schema.json`). `v1.3/`, `v1.2/`, `v1.1/` and `v1/` are kept unchanged so their `$id`s stay stable; see *Changes from v1.3*, *Changes from v1.2*, *Changes from v1.1* and *Changes from v1* below.
+The current version is **v1.5** (`v1.5/schema.json`). `v1.4/`, `v1.3/`, `v1.2/`, `v1.1/` and `v1/` are kept unchanged so their `$id`s stay stable; see *Changes from v1.4*, *Changes from v1.3*, *Changes from v1.2*, *Changes from v1.1* and *Changes from v1* below.
 
 ### The Unified Node Model
 
@@ -80,6 +80,8 @@ A paragraph's entry stands at a place in the paragraph. Join the segments (see *
 * **`variant`**: the witness reads otherwise in substance: another word, more words, fewer (`reading` is then empty), another order.
 * **`reference`**: the witness has in the sentence a reference or a figure that the edition has in the margin or not at all ("Is. XLII, 8" where the edition prints "Is. XLII").
 * **`correction`**: the text keeps a slip of the edition (or of the witness, where the edition was not compared), or a gap that the edition marks, and `reading` is the correction proposed. The text itself is never corrected: a document that stands in for the printed volume reports what the volume prints.
+* **`supplied`** (v1.5): the lemma is not in the edition: the text gives it from the witness (`witness` is the witness's name), and a reader must not cite it from the edition's page. No `reading`. It marks the exception to the rule below that text the edition does not print is not in the text at all: words the document's editor keeps, though the edition lacks them.
+* **`note`** (v1.5): the editor's remark on what the edition prints at the lemma, which stands as printed and is no slip (a letter set upside down, a broken letter). The remark is in `note`; `witness` is `editor`; no `reading`.
 
 A node's entry gives text of the witness that the edition does not print at all, such as an objection where the edition prints only "5. deest.": `text` holds the witness's paragraphs (each with its own `ref` and `latin_text`), `label` says what the text is in the witness, and `after` names the `node_id` or `paragraph_id` after which the witness has it (absent where it stands first). Such text has no place in the edition, and so no segments.
 
@@ -98,6 +100,15 @@ Every leaf-level `structural_node` is categorized by its scholastic function:
 * `expositio`: The commentary or exposition on the source text.
 * `conclusio`: Formal conclusions.
 * `textus`: The author's own continuous text in a unit with no scholastic or expository division: a chapter of the *Summa contra Gentiles* or of an opusculum, a sermon, a prayer.
+
+## Changes from v1.4
+
+v1.5 is a strict superset of v1.4: every v1.4 document is valid under v1.5. It adds two kinds of apparatus entry and one field:
+
+* **`supplied`**: words the text gives from the witness that the edition does not print.
+* **`note`**, with the field **`note`**: the editor's remark on what the edition prints at a place.
+
+See `v1.5/examples/sentences-supplied.json` (a clause of the commentary on the Sentences, Book III, that the edition lacks and the text keeps) and `v1.5/examples/sentences-note.json` (a letter the edition prints upside down).
 
 ## Changes from v1.3
 

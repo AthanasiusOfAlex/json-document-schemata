@@ -1,0 +1,63 @@
+{
+  "work_metadata": {
+    "id": "Scriptum",
+    "title_latin": "Scriptum super libros Sententiarum",
+    "title_english": "Commentary on the Sentences of Peter Lombard",
+    "siglum": "Scriptum",
+    "date_composition": "1252-1256",
+    "critical_edition": {
+      "name": "S. Thomae Aquinatis Scriptum super libros Sententiarum magistri Petri Lombardi episcopi Parisiensis, t. 1-2 ed. P. Mandonnet, t. 3-4 ed. M. F. Moos",
+      "publisher": "P. Lethielleux",
+      "year": "1929",
+      "notes": "Excerpt for the apparatus of v1.5, from a document built from the Latin text of aquinas.cc and collated with a scan of S. Thomae Aquinatis Scriptum super libros Sententiarum magistri Petri Lombardi episcopi Parisiensis, t. 1-2 ed. P. Mandonnet, t. 3-4 ed. M. F. Moos: the text is the edition's, in modern spelling, and each segment is a printed page. The edition prints the second a of quamdam upside down; the word stands as printed, and the apparatus gives the editor's note."
+    }
+  },
+  "body": [
+    {
+      "node_id": "Scriptum-II",
+      "node_type": "liber",
+      "number": 2,
+      "title_latin": "Scriptum Super Sententiis II",
+      "children": [
+        {
+          "node_id": "Scriptum-II-D17",
+          "node_type": "distinctio",
+          "number": 17,
+          "title_latin": "De productione hominis in se, secundum quod ex suis partibus constat",
+          "children": [
+            {
+              "node_id": "Scriptum-II-D17-divisio",
+              "node_type": "divisio_textus",
+              "title_latin": "Divisio textus",
+              "paragraphs": [
+                {
+                  "paragraph_id": "Scriptum-II-D17-divisio-p13",
+                  "segments": [
+                    {
+                      "latin_text": "Tertio determinat quamdam dubitationem, ibi: <i>sed utrum in corpore an extra corpus, etiam inter doctores scrupulosa quaestio est</i>.",
+                      "edition_location": {
+                        "volume": "2",
+                        "page": "411"
+                      }
+                    }
+                  ],
+                  "apparatus": [
+                    {
+                      "at": 2,
+                      "words": 1,
+                      "lemma": "quamdam",
+                      "kind": "note",
+                      "witness": "editor",
+                      "note": "The edition prints the second a of this word upside down."
+                    }
+                  ],
+                  "source_ref": "Sent.II.D17.Div.14"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
